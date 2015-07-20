@@ -8,6 +8,8 @@ This example project was created with [your convenience](http://imgs.xkcd.com/co
 
 **Static views included** for your review and in case you wish to work them into another template engine. It is recommended to use [Jekyll](http://jekyllrb.com) on your host to preview live edits to these files, but as an alternative you can always run Jekyll from the virtual machine using `jekyll serve --host 0.0.0.0` and then nagivate to [http://192.168.33.10:4000](http://192.168.33.10:4000).
 
+**JSON API endpoints** can be reached by appending a .json filetype to paths. Example: http://192.168.33.10/commits/recent.json.
+
 **Easily deploy to Heroku** this project was built on top of the Friends of Cake [application template](https://github.com/FriendsOfCake/app-template), which is useful for helping rapidly generate application skeletons and prototypes that are Heroku-ready. Use the official [PHP Heroku buildpack](https://github.com/heroku/heroku-buildpack-php) to deploy an instance of this project to Heroku.
 
 ### Requirements
