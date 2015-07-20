@@ -10,9 +10,9 @@ This example project was created with [your convenience](http://imgs.xkcd.com/co
 
 ### Requirements
 
-PHP 5.4+
-Ruby 1.9+
-Composer
-Bower
-MariaDB or MySQL
-Jekyll (_opt_)
+* PHP 5.4+
+* Ruby 1.9+
+* Composer
+* Bower
+* MariaDB or MySQL
+* Jekyll (_opt_)
